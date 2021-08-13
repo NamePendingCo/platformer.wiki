@@ -2,3 +2,4 @@ List of tutorials here:
 
 * [This](https://learn.unity.com/project/2d-platformer-template) is a project that can be modified by a user to mess around with. It is not really a step by step for coding, but is useful to get a reference to look at/ have a project to toy with.
 * [This](https://www.youtube.com/playlist?list=PLX2vGYjWbI0REfhDHPpdIBjjrzDHDP-xT) is a playlist on YouTube by Unity for how to make a 2D platformer.
+* [This](https://www.youtube.com/watch?v=UbPiCgCkHTE&list=PLPV2KyIb3jR42oVBU6K2DIL6Y22Ry9J1c) is a playlist of a step-by-step tutorial of a simple 2D platformer by Brackeys from scratch, going into both some coding and some graphics.
